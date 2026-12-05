@@ -105,6 +105,16 @@ Evaluates product-level performance through target comparisons, profitability an
 
 ---
 
+## 🎥 Dashboard Walkthrough
+
+Watch the interactive Power BI dashboard demonstration:
+
+[▶ Watch Dashboard Walkthrough (1:30)](video/AdventureWorks_Sales_Dashboard_Walkthrough.mp4)
+
+The walkthrough showcases dashboard navigation, key performance indicators, interactive slicers and filters, and analytical insights across all four dashboard pages.
+
+---
+
 ## 💡 Key Business Insights
 
 Based on the dashboard's default view, the following business insights were identified:
@@ -167,6 +177,9 @@ AdventureWorks-Sales-Performance-Analysis/
 │   ├── 02-Regional-Performance.png
 │   ├── 03-Customer-Analysis.png
 │   └── 04-Product-Performance.png
+│
+├── video/
+│   └── AdventureWorks_Sales_Dashboard_Walkthrough.mp4
 │
 └── README.md
 ```

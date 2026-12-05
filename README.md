@@ -109,7 +109,7 @@ Evaluates product-level performance through target comparisons, profitability an
 
 Watch the interactive Power BI dashboard demonstration:
 
-[▶ Watch Dashboard Walkthrough (1:30)](video/AdventureWorks_Sales_Dashboard_Walkthrough.mp4)
+[▶ Watch Dashboard Walkthrough (1:30)]([video/AdventureWorks_Sales_Dashboard_Walkthrough.mp4](https://github.com/sanshh/AdventureWorks-Sales-Performance-Analysis/blob/main/Video/AdventureWorks_Sales_Dashboard_Walkthrough.mp4))
 
 The walkthrough showcases dashboard navigation, key performance indicators, interactive slicers and filters, and analytical insights across all four dashboard pages.
 

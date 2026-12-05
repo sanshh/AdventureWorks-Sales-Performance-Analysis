@@ -107,17 +107,17 @@ Evaluates product-level performance through target comparisons, profitability an
 
 ## 💡 Key Business Insights
 
-Based on the dashboard's default report view:
+Based on the dashboard's default view, the following business insights were identified:
 
-1. **Product Category Performance:** Accessories recorded the highest order volume at approximately 17K, followed by Bikes at 13.9K and Clothing at 7K.
+1. **Product Category Performance:** Accessories generated the highest order volume at approximately **17K orders**, followed by Bikes at **13.9K** and Clothing at **7K**, indicating stronger demand for accessory products.
 
-2. **Customer Analysis:** Customers in Professional occupations accounted for the highest order volume among the displayed occupation groups, at approximately 7.9K.
+2. **Customer Occupation Analysis:** Customers in Professional occupations contributed the highest order volume, with approximately **7.9K orders** among the displayed occupation groups.
 
-3. **Product Trends:** Tires and Tubes emerged as the most ordered product type.
+3. **Product Demand Analysis:** Tires and Tubes emerged as the most ordered product type, highlighting their strong contribution to overall product demand.
 
-4. **Product Returns:** Shorts was identified as the most returned product type.
+4. **Product Return Trends:** Shorts were identified as the most returned product type, making them a potential area for further investigation into product quality, sizing, or customer expectations.
 
-These observations help explore product demand, customer purchasing patterns, and return trends.
+**Business Takeaway:** The analysis highlights differences in product category demand, customer purchasing patterns, and product return trends. These insights can help businesses identify high-performing categories and areas that may require further attention.
 
 ---
 
